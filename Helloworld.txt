@@ -1,0 +1,19 @@
+git config --- Set Git username/email/settings.
+git init --- Initialize a new Git repository in the current folder.
+git clone--- Downloads repository from GitHub to your computer.
+git pull --- Downloads latest changes from GitHub and merges them into your project.
+git push --- Uploads local commits to GitHub. Now teammates can see your work.
+             A local commit is a commit saved only on your own computer (local repository).
+git add . ---Adds all changed files to staging area(. means all files)
+            The Staging Area is a temporary place where Git keeps changes before saving them permanently in a commit.
+git status --- modified files,staged files ,current branch
+git commit --- Creates permanent save point.
+git log --- Shows commit history.  used for debugging ,understanding history.
+git reset app.js --- Removes file from staging area. You accidentally added wrong file.
+git restore app.js --- Restores file to last committed version.
+git stash --- Temporarily saves unfinished work.
+Switch branches : 
+                 Go to another branch --- git checkout branch-name
+                 Create and switch to a new branch --- git checkout -b new-branch
+Restore a file: 
+               Discard changes in a file ---> git checkout -- filename.txt
